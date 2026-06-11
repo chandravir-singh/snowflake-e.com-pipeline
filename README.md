@@ -24,4 +24,4 @@ STG → STREAM → DIM (SCD2) → FACT → TASK → ANALYTICS
 - Revenue Calculation
 - Top Customers
 - Daily Sales Growth
-- Product Performance****
+- Product Performance
